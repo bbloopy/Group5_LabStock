@@ -128,3 +128,23 @@ Items:
   2. Beaker 50mL x2
 ==========================================
 
+==========================================
+   CHEMISTRY EQUIPMENT BORROWING SYSTEM
+              OFFICIAL RECEIPT
+==========================================
+Receipt No. : R-000003
+Date        : 11/30/2026
+Time        : 18:30
+Student Name: Jeerho Laylo
+Student No. : 12510092
+Course ID   : LBYCH1A
+Section     : E28
+Type        : BORROW
+Purpose     : experiments
+Status      : APPROVED
+------------------------------------------
+Items:
+  1. Stirring Rod 250mm x5
+  2. Watch Glass 100mm x4
+==========================================
+

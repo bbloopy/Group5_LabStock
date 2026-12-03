@@ -1,2 +1,3 @@
 1|12512353|Jeerho Laylo|Glass Funnel 75mm:10;Beaker 50mL:2|BORROW|11/21/2026|19:14|Lab Experiments|APPROVED|N/A|N/A
-2|12512353|Mar Tanglao II|Bunsen Burner:2;Beaker 250mL:5|BORROW|11/22/2026|11:21|Lab Experiment|PENDING|LBYCH1A|E28
+2|12512353|Mar Tanglao II|Bunsen Burner:2;Beaker 250mL:5|BORROW|11/22/2026|11:21|Lab Experiment|REJECTED|LBYCH1A|E28
+3|12510092|Jeerho Laylo|Stirring Rod 250mm:5;Watch Glass 100mm:4|BORROW|11/30/2026|18:30|experiments|APPROVED|LBYCH1A|E28
